@@ -1,0 +1,6 @@
+{
+  "name": "SafeWatch HSE - سامانه هوشمند نظارت و مدیریت ایمنی",
+  "description": "سامانه هوشمند نظارت، پایش عملکرد پرسنل و مدیریت تشویق و تنبیه HSE با پایگاه داده رابطه‌ای و هوش مصنوعی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
