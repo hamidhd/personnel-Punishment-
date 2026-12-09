@@ -1,0 +1,26 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import path from 'path';
+
+export default defineConfig(({ command, mode }) => {
+  const basePath = process.env.BASE_PATH || '/punishment/';
+  
+  return {
+    base: basePath,
+    plugins: [react()],
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, './src'),
+      },
+    },
+    build: {
+      outDir: 'dist',
+      assetsDir: 'assets',
+      emptyOutDir: true,
+    },
+    server: {
+      port: 3006,
+      host: '0.0.0.0',
+    },
+  };
+});
